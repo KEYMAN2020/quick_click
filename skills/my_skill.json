@@ -1,0 +1,64 @@
+{
+  "name" : "my_skill",
+  "description" : "QuickClick 录制的技能包",
+  "version" : "1.0",
+  "startUrl" : "https://www.baidu.com/",
+  "createdAt" : null,
+  "steps" : [ {
+    "id" : "d8f1095a",
+    "index" : 1,
+    "type" : "click",
+    "selector" : "span.title-content-title",
+    "xpath" : "//span[text()='“没骗你 大米真的越来越难吃了”']",
+    "value" : null,
+    "variable" : false,
+    "variableName" : null,
+    "duration" : 0,
+    "description" : "点击 <span .title-content-title> “没骗你 大米真的越来越难吃了”",
+    "element" : {
+      "tag" : "span",
+      "id" : "",
+      "className" : "title-content-title",
+      "cssSelector" : "span.title-content-title",
+      "xpath" : "//span[text()='“没骗你 大米真的越来越难吃了”']",
+      "text" : "“没骗你 大米真的越来越难吃了”",
+      "attributes" : {
+        "class" : "title-content-title"
+      },
+      "pageUrl" : "https://www.baidu.com/",
+      "timestamp" : 1779275795652
+    }
+  }, {
+    "id" : "31a8d4ff",
+    "index" : 2,
+    "type" : "click",
+    "selector" : "#chat-textarea",
+    "xpath" : "//*[@id='chat-textarea']",
+    "value" : null,
+    "variable" : false,
+    "variableName" : null,
+    "duration" : 0,
+    "description" : "点击 <textarea #chat-textarea .chat-input-textarea chat-input-scroll-style>",
+    "element" : {
+      "tag" : "textarea",
+      "id" : "chat-textarea",
+      "className" : "chat-input-textarea chat-input-scroll-style",
+      "cssSelector" : "#chat-textarea",
+      "xpath" : "//*[@id='chat-textarea']",
+      "text" : "",
+      "attributes" : {
+        "id" : "chat-textarea",
+        "class" : "chat-input-textarea chat-input-scroll-style",
+        "data-ai-placeholder" : "一周控糖低卡食谱推荐",
+        "data-normal-placeholder" : "习近平将为普京举行欢迎宴会",
+        "rows" : "1",
+        "style" : "height: 28px;",
+        "autocomplete" : "off",
+        "placeholder" : "习近平将为普京举行欢迎宴会"
+      },
+      "pageUrl" : "https://www.baidu.com/",
+      "timestamp" : 1779275795874
+    }
+  } ],
+  "parameters" : { }
+}

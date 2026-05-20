@@ -1,0 +1,43 @@
+# Maven
+target/
+*.jar
+*.war
+!build-exe.bat
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Java
+*.class
+*.log
+
+# Build outputs
+installer/
+*.exe
+
+# Local tools
+tools/chromedriver/chromedriver.exe
+
+# Claude/AI
+.claude/
+memory/
+SOUL.md
+USER.md
+*.jsonl
+
+# Python (ai-team integration)
+__pycache__/
+*.pyc

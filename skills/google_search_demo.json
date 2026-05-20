@@ -1,0 +1,57 @@
+{
+  "name": "google_search_demo",
+  "description": "示例：在 Google 搜索关键词并点击第一个结果",
+  "version": "1.0",
+  "startUrl": "https://www.google.com",
+  "createdAt": "2026-05-20 01:40:00",
+  "steps": [
+    {
+      "id": "step001",
+      "index": 1,
+      "type": "input",
+      "selector": "textarea[name='q']",
+      "xpath": "//textarea[@name='q']",
+      "value": "{{keyword}}",
+      "variable": true,
+      "variableName": "keyword",
+      "description": "输入搜索关键词"
+    },
+    {
+      "id": "step002",
+      "index": 2,
+      "type": "wait",
+      "duration": 1500,
+      "description": "等待输入稳定"
+    },
+    {
+      "id": "step003",
+      "index": 3,
+      "type": "click",
+      "selector": "input[name='btnK']",
+      "xpath": "//input[@name='btnK']",
+      "description": "点击 Google 搜索按钮"
+    },
+    {
+      "id": "step004",
+      "index": 4,
+      "type": "wait",
+      "duration": 3000,
+      "description": "等待搜索结果加载"
+    },
+    {
+      "id": "step005",
+      "index": 5,
+      "type": "click",
+      "selector": "#search h3",
+      "xpath": "//*[@id='search']//h3",
+      "description": "点击第一个搜索结果"
+    }
+  ],
+  "parameters": {
+    "keyword": {
+      "type": "string",
+      "default": "test",
+      "description": "搜索关键词"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "百度搜索测试",
+  "description": "自动化百度搜索流程测试",
+  "version": "1.0.0",
+  "startUrl": "https://www.baidu.com",
+  "steps": [
+    {
+      "index": 0,
+      "type": "navigate",
+      "value": "https://www.baidu.com",
+      "description": "打开百度首页"
+    },
+    {
+      "index": 1,
+      "type": "wait",
+      "duration": 2000,
+      "description": "等待页面加载"
+    }
+  ],
+  "parameters": {
+    "keyword": {
+      "type": "string",
+      "default": "QuickClick",
+      "description": "搜索关键词"
+    }
+  }
+}
